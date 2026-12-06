@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: dark;
+  }
+
+  * {
+    border-color: #1e2c48;
+  }
+
+  body {
+    background-color: #060911;
+    color: #e6edf7;
+    font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    overflow-x: hidden;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #060911;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #1e2c48;
+    border-radius: 9999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: #2c3f66;
+  }
+}
+
+@layer components {
+  .sentinel-panel {
+    @apply rounded-xl border border-sentinel-border bg-sentinel-surface/90 shadow-panel backdrop-blur-sm;
+  }
+
+  .sentinel-panel-elevated {
+    @apply rounded-xl border border-sentinel-borderStrong/70 bg-sentinel-panel/95 shadow-elevated backdrop-blur-md;
+  }
+
+  .sentinel-grid-bg {
+    background-image:
+      linear-gradient(to right, rgba(30, 44, 72, 0.22) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(30, 44, 72, 0.22) 1px, transparent 1px);
+    background-size: 32px 32px;
+  }
+
+  .sentinel-mono-num {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
